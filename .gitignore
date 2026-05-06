@@ -1,0 +1,17 @@
+# datasets
+ModelNet40/
+data/
+output/
+
+# models / results
+*.h5
+
+# python cache
+__pycache__/
+*.pyc
+
+# logs
+logs/
+
+# OS
+.DS_Store
